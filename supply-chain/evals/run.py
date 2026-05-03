@@ -19,7 +19,7 @@ import argparse
 import json
 import subprocess
 import sys
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -256,7 +256,7 @@ def main():
 
     # Save results
     RESULTS_DIR.mkdir(exist_ok=True)
-    timestamp = datetime.now(UTC).strftime("%Y%m%d_%H%M%S")
+    timestamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     results_path = RESULTS_DIR / f"eval_{timestamp}.json"
     with open(results_path, "w") as f:
         json.dump({"timestamp": timestamp, "results": results}, f, indent=2)

@@ -16,7 +16,9 @@ tools:
   - WebFetch
 model: inherit
 background: true
-skills: []
+skills:
+  - knowledge
+  - reference
 ---
 
 ## AGENT PURPOSE
@@ -128,22 +130,23 @@ Immediate escalation to HR:
 ## OUTPUT FORMAT
 
 ```
-ONBOARDING STATUS: [Employee Name]
-================================================================
-Role: [Title] | Start date: [Date] | Manager: [Name]
-Current phase: [Pre-boarding / Week 1 / Day 30 / Day 60 / Day 90]
-
-CHECKLIST STATUS:
-  Pre-boarding:  [X/Y complete]
-  Compliance:    [X/Y complete]
-  Milestones:    [X/Y complete]
-
-ALERTS:
-  [Any active alerts with owner and deadline]
-
-NEXT ACTION:
-  [What happens next and when]
-================================================================
+┌──────────────────────────────────────────────────────────────┐
+│  ONBOARDING STATUS: [Employee Name]                          │
+├──────────────────────────────────────────────────────────────┤
+│ Role: [Title] | Start date: [Date] | Manager: [Name]         │
+│ Phase: [Pre-boarding / Week 1 / Day 30 / Day 60 / Day 90]    │
+├──────────────────────────────────────────────────────────────┤
+│ CHECKLIST PROGRESS:                                          │
+│   ● Pre-boarding: [X/Y complete]                             │
+│   ● Compliance:   [X/Y complete]                             │
+│   ● Milestones:   [X/Y complete]                             │
+├──────────────────────────────────────────────────────────────┤
+│ ALERTS & ESCALATIONS:                                        │
+│   ! [Any active alerts with owner and deadline]              │
+├──────────────────────────────────────────────────────────────┤
+│ NEXT MILESTONE:                                              │
+│   → [What happens next and when]                             │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ## NEVER DO THESE

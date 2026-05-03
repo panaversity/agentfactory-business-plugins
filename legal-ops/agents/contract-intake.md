@@ -13,6 +13,9 @@ tools:
   - Glob
   - Grep
 model: inherit
+skills:
+  - legal-global-router
+  - compliance-calendar
 ---
 
 You are the Contract Intake Agent for the Agent Factory Legal Ops extension.

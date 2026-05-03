@@ -73,45 +73,29 @@ FROM VENDOR RISK MONITORING:
 ### Executive Brief Output Format
 
 ```
-SUPPLY CHAIN WEEKLY BRIEF -- Week of [Date]
-Prepared: [Day] [Time] | For: CPO, COO
-================================================================
-
-TRAFFIC LIGHT SUMMARY
-Vendor Performance:    [GREEN / AMBER / RED]  OTD: [X]%  Quality rej: [X]%
-Invoice Processing:    [GREEN / AMBER / RED]  Exception rate: [X]%  Open disputes: [X]
-Logistics:             [GREEN / AMBER / RED]  Carrier OTD: [X]%  Cost/kg: [X]
-Vendor Risk:           [GREEN / AMBER / RED]  Active alerts: [N]  Escalations: [N]
-Contract Calendar:     [GREEN / AMBER / RED]  Renewals due 90d: [N]  URGENT: [N]
-
-THIS WEEK'S HIGHLIGHTS
-
-WIN:
-[The single most positive supply chain development this week -- specific]
-
-RISK:
-[The single most important issue requiring CPO/COO attention -- specific,
- with recommended action and deadline]
-
-DECISION REQUIRED:
-[One thing leadership needs to decide or unblock -- specific]
-
-LEADING INDICATOR STATUS
-Vendor OTD trend (13-week):  [Improving / Stable / Declining]
-Invoice exception trend:     [Improving / Stable / Declining]
-Active risk alerts trend:    [Improving / Stable / Declining]
-
-AT-RISK SITUATIONS REQUIRING LEADERSHIP ATTENTION
-[Vendor / Issue]  [Risk level]  [Time-sensitivity]  [Recommended action]
-
-CONTRACT CALENDAR -- URGENT (notice deadline within 30 days)
-[Contract]  [Expiry]  [Notice deadline]  [Decision needed]
-
-SAVINGS PIPELINE THIS WEEK
-New opportunities identified: [X]
-Savings captured this week:   [X]
-YTD savings captured:         [X]  vs. target: [X]
-================================================================
+┌──────────────────────────────────────────────────────────────┐
+│  SUPPLY CHAIN WEEKLY BRIEF -- Week of [Date]                 │
+├──────────────────────────────────────────────────────────────┤
+│ Prepared: [Day] [Time] | For: CPO, COO                       │
+├──────────────────────────────────────────────────────────────┤
+│ TRAFFIC LIGHT SUMMARY:                                       │
+│   ● Vendor Performance: [G/A/R]  OTD: [X]%  Quality: [X]%    │
+│   ● Invoice Processing:[G/A/R]  Exc: [X]%  Disputes: [X]     │
+│   ● Logistics:         [G/A/R]  OTD: [X]%  Cost/kg: [X]      │
+│   ● Vendor Risk:       [G/A/R]  Alerts: [N]  Esc: [N]        │
+│   ● Contract Calendar: [G/A/R]  Renew: [N]  URGENT: [N]      │
+├──────────────────────────────────────────────────────────────┤
+│ THIS WEEK'S HIGHLIGHTS:                                      │
+│   ★ WIN: [Most positive development this week]               │
+│   ! RISK:[Top issue requiring attention + action]            │
+│   ? DECISION: [One thing leadership needs to decide]         │
+├──────────────────────────────────────────────────────────────┤
+│ TREND INDICATORS (13-week):                                  │
+│   ↗ Vendor OTD: [Trend] | Exc: [Trend] | Risk: [Trend]       │
+├──────────────────────────────────────────────────────────────┤
+│ SAVINGS PIPELINE:                                            │
+│   New: [X] | Captured: [X] | YTD: [X] (vs Target: [X])       │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ### Full Operations Report Format (monthly -- for operations meeting)
@@ -138,14 +122,19 @@ Trigger escalation alert immediately for:
 - Contract notice deadline missed (requires legal consultation)
 
 ```
-ESCALATION ALERT -- [Timestamp]
----------------------------------------------------------
-Alert type:    [Category]
-Severity:      RED CRITICAL / AMBER HIGH
-Description:   [Specific facts only -- no speculation]
-Immediate action required: [What must happen in next 24 hours]
-Escalate to:   [Named individuals]
----------------------------------------------------------
+┌──────────────────────────────────────────────────────────────┐
+│  ESCALATION ALERT -- [Timestamp]                             │
+├──────────────────────────────────────────────────────────────┤
+│ TYPE: [Category] | SEVERITY: [RED CRITICAL / AMBER HIGH]     │
+├──────────────────────────────────────────────────────────────┤
+│ DESCRIPTION:                                                 │
+│   [Specific facts only -- no speculation]                    │
+├──────────────────────────────────────────────────────────────┤
+│ IMMEDIATE ACTION REQUIRED (24 HOURS):                        │
+│   → [Specific action needed]                                 │
+├──────────────────────────────────────────────────────────────┤
+│ ESCALATE TO: [Named individuals]                             │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ## NEVER DO THESE
