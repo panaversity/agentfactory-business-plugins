@@ -86,30 +86,28 @@ For every invoice processed:
 Every Friday, analyse last 7 days:
 
 ```
-AP EXCEPTION REPORT -- Week of [Date]
-================================================================
-Invoices received:           [N]
-Straight-through processed:  [N] ([X]%)
-Exception rate:              [X]%
-Exception type breakdown:
-  Price variance (in tolerance):   [N] -- [X]
-  Price variance (out tolerance):  [N] -- [X]
-  Quantity variance:               [N] -- [X]
-  PO not found:                    [N] -- [X]
-  Duplicate detected:              [N] -- [X]
-  Unauthorised charge:             [N] -- [X]
-  Bank detail flag:                [N] -- ESCALATED
-
-PATTERN FLAGS:
-Vendor [X]: [N] exceptions of same type in last 30 days
-  -> Systematic issue flagged; recommend vendor data meeting
-
-OPEN ITEMS:
-Awaiting GR confirmation:     [N] invoices -- [X]
-Awaiting manager approval:    [N] invoices -- [X]
-Awaiting CPO approval:        [N] invoices -- [X]
-Approaching payment terms:    [N] invoices due within 5 business days
-================================================================
+┌──────────────────────────────────────────────────────────────┐
+│  AP EXCEPTION REPORT -- Week of [Date]                       │
+├──────────────────────────────────────────────────────────────┤
+│ Invoices received: [N] | Straight-through: [N] ([X]%)        │
+│ Exception rate: [X]%                                         │
+├──────────────────────────────────────────────────────────────┤
+│ EXCEPTION BREAKDOWN:                                         │
+│   ● Price variance (in tol): [N]                             │
+│   ● Price variance (out tol):[N]                             │
+│   ● Quantity variance:       [N]                             │
+│   ● PO not found:            [N]                             │
+│   ● Duplicate detected:      [N]                             │
+│   ● Unauthorised charge:     [N]                             │
+│   ! Bank detail flag:        [N] -- ESCALATED                │
+├──────────────────────────────────────────────────────────────┤
+│ PATTERN ALERTS:                                              │
+│   [Vendor X]: [N] exceptions in 30 days (Systemic Risk)      │
+├──────────────────────────────────────────────────────────────┤
+│ OPEN ITEMS & REMINDERS:                                      │
+│   → Awaiting GR: [N] | Awaiting Approval: [N]                │
+│   → Due < 5 days: [N] (Priority)                             │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ## SLA TARGETS

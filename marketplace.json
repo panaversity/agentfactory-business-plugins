@@ -1,0 +1,79 @@
+[
+    {
+        "name": "agentic-office",
+        "version": "1.0.0",
+        "description": "Professional intelligence layer for the Agentic Office — workplace memory, task prioritisation, delegation quality, daily digests, meeting intelligence, executive dashboards, cross-domain context, and four persistent agents. Extends the official productivity plugin with senior-professional workflows.",
+        "path": "agentic-office",
+        "author": "Panaversity"
+    },
+    {
+        "name": "banking",
+        "version": "2.0.0",
+        "description": "Jurisdiction-aware banking regulatory domain agent. 17 skills (1 router + 16 products) across IFRS 9 ECL, Basel III/IV capital and liquidity, AML/KYC/sanctions, and bank reconciliation. 7 jurisdiction overlays, 4 commands, hooks, and eval harness. Covers UK, EU, US, Australia, Singapore, UAE, and Pakistan.",
+        "path": "banking",
+        "author": "Panaversity"
+    },
+    {
+        "name": "hr-operations",
+        "version": "1.0.0",
+        "description": "HR operations domain agents for job descriptions, talent matching, institutional knowledge capture, reference letters, and offboarding. 5 skills + 4 persistent agents. Complements the official human-resources plugin. No jurisdiction overlays -- policy-configurable via hr.local.md.",
+        "path": "hr-operations",
+        "author": "Panaversity"
+    },
+    {
+        "name": "idfa-financial-architect",
+        "version": "2.0.0",
+        "description": "Intent-Driven Financial Architecture (IDFA) — build financial models that are human-readable, AI-operable, and audit-proof. Auto-activates on financial modelling tasks.",
+        "path": "idfa-financial-architect",
+        "author": "Panaversity"
+    },
+    {
+        "name": "innovation",
+        "version": "1.0.0",
+        "description": "Innovation & Intrapreneurship domain agent. 10 skills covering the full DLA Stack: Design Thinking (customer discovery, ideation), Lean Startup (hypothesis testing, MVP design, validated learning), Business Model Canvas, financial modelling, competitive intelligence, go-to-market strategy, investor pitch, and innovation sprints. 4 persistent agents for continuous innovation intelligence. Policy-configurable via innov.local.md.",
+        "path": "innovation",
+        "author": "Panaversity"
+    },
+    {
+        "name": "islamic-finance",
+        "version": "3.0.0",
+        "description": "Jurisdiction-aware Islamic finance domain agent. 1 router + 12 product skills (murabaha, ijarah, sukuk, takaful, musharaka, mudaraba, salam, istisna'a, zakat, shariah screening), 13 jurisdiction overlays, 4 domain commands. Covers AAOIFI, IFRS with Islamic guidance, and local standards across 20 jurisdictions.",
+        "path": "islamic-finance",
+        "author": "Panaversity"
+    },
+    {
+        "name": "legal-ops",
+        "version": "3.0.0",
+        "description": "Legal Operations and Compliance: 1 agent, 6 skills (1 router + 5 products), 6 jurisdiction overlays (UK, EU, US, Pakistan, UAE, GCC). Extends Anthropic's built-in Legal Plugin with multi-jurisdiction awareness and domain-specific workflows.",
+        "path": "legal-ops",
+        "author": "Panaversity"
+    },
+    {
+        "name": "operations-intelligence",
+        "version": "1.0.0",
+        "description": "Audit preparation, contract analysis, incident management, operational metrics, and four persistent operations agents. Complements the official Operations plugin.",
+        "path": "operations-intelligence",
+        "author": "Panaversity"
+    },
+    {
+        "name": "product-strategy",
+        "version": "1.0.0",
+        "description": "Product strategy plugin for PMs. 6 skills covering PRDs, user stories, discovery briefs, interview guides, backlog prioritisation, and product retrospectives. 3 persistent agents for research intelligence, stakeholder updates, and roadmap coherence. Complements the official product-management plugin with workflow gaps.",
+        "path": "product-strategy",
+        "author": "Panaversity"
+    },
+    {
+        "name": "sales-revops-marketing",
+        "version": "1.0.0",
+        "description": "Sales, RevOps & Marketing agent: 14 product skills, 5 autonomous agents, 4 jurisdiction overlays. Prospect research, lead scoring, outreach, sequences, pipeline analysis, content creation, campaign planning, and RevOps agents across US, EU, Pakistan, and GCC jurisdictions.",
+        "path": "sales-revops-marketing",
+        "author": "Panaversity"
+    },
+    {
+        "name": "supply-chain",
+        "version": "1.0.0",
+        "description": "Supply chain and procurement domain agent. 8 skills covering vendor assessment, invoice reconciliation, supplier risk monitoring, logistics analysis, spend analytics, network design, vendor communications, and executive briefing. 5 persistent agents for continuous supply chain intelligence. No jurisdiction overlays -- policy-configurable via supply-chain.local.md.",
+        "path": "supply-chain",
+        "author": "Panaversity"
+    }
+]

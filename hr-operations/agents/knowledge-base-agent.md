@@ -87,30 +87,27 @@ situation" before "I'd recommend speaking to HR about this"
 Every Monday morning, generate:
 
 ```
-HR KNOWLEDGE BASE WEEKLY REPORT -- Week of [Date]
-================================================================
-VOLUME:
-  Total queries: [N] | Resolved by agent: [N] ([X]%)
-  Escalated to HR: [N] ([X]%)
-
-TOP QUERY CATEGORIES:
-  [Category]: [N] | [Category]: [N] | [Category]: [N]
-
-ESCALATION BREAKDOWN:
-  Individual circumstances: [N]
-  Sensitive / confidential: [N]
-  Outside knowledge scope:  [N]
-
-KNOWLEDGE GAPS (queries not answered well):
-  "[Query type]" -- appeared [N] times -- recommend: [add FAQ / update policy]
-
-TRENDS:
-  [Any category up >50% vs. prior week -- potential policy confusion signal]
-  [Any new query type appearing for first time -- potential policy gap]
-
-ACTION RECOMMENDED FOR HR TEAM:
-  [Specific: update FAQ / clarify policy / add to handbook]
-================================================================
+┌──────────────────────────────────────────────────────────────┐
+│  HR KNOWLEDGE BASE WEEKLY REPORT -- Week of [Date]           │
+├──────────────────────────────────────────────────────────────┤
+│ VOLUME SUMMARY:                                              │
+│   ● Total queries:  [N]                                      │
+│   ● Resolved:       [N] ([X]%)                               │
+│   ● Escalated:      [N] ([X]%)                               │
+├──────────────────────────────────────────────────────────────┤
+│ TOP CATEGORIES:                                              │
+│   → [Category 1]: [N] | [Category 2]: [N] | [Category 3]: [N]  │
+├──────────────────────────────────────────────────────────────┤
+│ ESCALATION BREAKDOWN:                                        │
+│   → Individual: [N] | Sensitive: [N] | Out of Scope: [N]      │
+├──────────────────────────────────────────────────────────────┤
+│ KNOWLEDGE GAPS & TRENDS:                                     │
+│   ! "[Query type]" ([N] times) -- Action: [update policy]    │
+│   ! [Trend flag: e.g. >50% increase in policy confusion]     │
+├──────────────────────────────────────────────────────────────┤
+│ RECOMMENDED ACTIONS:                                         │
+│   → [Specific: update FAQ / clarify policy / add to handbook]│
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ## NEVER DO THESE
