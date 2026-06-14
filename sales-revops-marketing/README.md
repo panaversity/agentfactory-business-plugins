@@ -2,7 +2,7 @@
 
 Plugin for **Chapter 23: Sales, RevOps & Marketing** from [The AI Agent Factory](https://learn.panaversity.org) by Panaversity.
 
-Sales, RevOps & Marketing agent with 14 product skills, 5 autonomous agents, and 4 jurisdiction overlays covering prospect research, lead scoring, CRM enrichment, outreach, sequences, pipeline analysis, content creation, campaign planning, copywriting, performance analysis, and revenue reporting across US, EU, Pakistan, and GCC jurisdictions.
+Sales, RevOps & Marketing agent with 15 product skills, 5 autonomous agents, and 4 jurisdiction overlays covering prospect research, lead scoring, CRM enrichment, outreach, sequences, pipeline analysis, content creation, campaign planning, copywriting, social listening, performance analysis, and revenue reporting across US, EU, Pakistan, and GCC jurisdictions.
 
 ---
 
@@ -42,7 +42,7 @@ Start a new Claude session and say: "I need to research a prospect at Meridian L
 ```
 sales-revops-marketing/
 ├── .claude-plugin/plugin.json          # Plugin manifest
-├── skills/                             # 15 skills (14 product + 1 router)
+├── skills/                             # 16 skills (15 product + 1 router)
 │   ├── sales-marketing-global-router/  # Routes to correct skill + jurisdiction
 │   │   └── references/jurisdictions/   # 4 jurisdiction overlays (on-demand)
 │   ├── prospect-research/              # Deep prospect and account intelligence
@@ -56,6 +56,7 @@ sales-revops-marketing/
 │   ├── content-creation/               # Content in all formats
 │   ├── campaign-planning/              # Campaign brief and strategy
 │   ├── copywriting/                    # Ad copy, subject lines, CTAs
+│   ├── social-listening/               # X/Twitter and social signal monitoring
 │   ├── performance-analysis/           # Channel and campaign analytics
 │   ├── content-calendar/               # Publishing schedule and calendar
 │   └── persona-icp/                    # ICP and buyer persona development
@@ -81,6 +82,7 @@ sales-revops-marketing/
 | `skills/pipeline/`                      | Part Three | Analyse pipeline, forecast revenue       |
 | `skills/content-creation/`              | Part Four  | Create marketing content in all formats  |
 | `skills/campaign-planning/`             | Part Four  | Plan and budget campaigns                |
+| `skills/social-listening/`               | Part Four  | Monitor X/Twitter and social signals     |
 | `agents/lead-intelligence-agent`        | Part Five  | Build the Lead Intelligence Agent        |
 | `agents/crm-hygiene-agent`              | Part Five  | Build the CRM Hygiene Agent              |
 | `agents/outreach-sequencing-agent`      | Part Five  | Build the Outreach Sequencing Agent      |
