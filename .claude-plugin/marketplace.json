@@ -2,7 +2,7 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "agentfactory-business",
   "version": "1.0.0",
-  "description": "Business domain agent plugins from The AI Agent Factory — Part 3: Business Domain Agent Workflows",
+  "description": "Business domain agent plugins from The AI Agent Factory \u2014 Part 3: Business Domain Agent Workflows",
   "owner": {
     "name": "Panaversity",
     "email": "info@panaversity.org"
@@ -17,7 +17,7 @@
     },
     {
       "name": "idfa-financial-architect",
-      "description": "Intent-Driven Financial Architecture (IDFA) — a financial modeling language that replaces Excel cell references with Named Ranges. Four guardrails, three layers, five core skills.",
+      "description": "Intent-Driven Financial Architecture (IDFA) \u2014 a financial modeling language that replaces Excel cell references with Named Ranges. Four guardrails, three layers, five core skills.",
       "source": "./idfa-financial-architect",
       "version": "2.0.0",
       "category": "finance"
@@ -38,7 +38,7 @@
     },
     {
       "name": "sales-revops-marketing",
-      "description": "Sales, RevOps & Marketing agent: 14 product skills, 5 agent skills, 4 jurisdiction overlays, 4 domain commands. Prospect research, lead scoring, outreach, sequences, pipeline analysis, content creation, campaign planning, and RevOps agents across US, EU, Pakistan, and GCC jurisdictions.",
+      "description": "Sales, RevOps & Marketing agent: 15 product skills, 5 agent skills, 4 jurisdiction overlays, 4 domain commands. Prospect research, lead scoring, outreach, sequences, pipeline analysis, content creation, campaign planning, and RevOps agents across US, EU, Pakistan, and GCC jurisdictions.",
       "source": "./sales-revops-marketing",
       "version": "1.0.0",
       "category": "sales"

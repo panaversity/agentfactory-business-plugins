@@ -12,7 +12,7 @@ description: >
   operations, marketing qualified lead, MQL, sales qualified lead, SQL,
   sales accepted lead, SAL, ghostwrite, personalised outreach, account
   intelligence, signal, timing signal, brand voice, content calendar,
-  campaign brief, ad copy, landing page, subject line, A/B test.
+  campaign brief, ad copy, landing page, subject line, A/B test, social listening, brand monitoring, X monitoring, Twitter monitoring, competitor posts, mention tracking.
   NOT for: legal advice, contract review, regulatory compliance, financial advisory, tax advice, HR decisions, litigation strategy.
 ---
 
@@ -31,6 +31,7 @@ description: >
 | Content creation (any format)             | skills/content-creation/SKILL.md     |
 | Campaign planning, campaign brief         | skills/campaign-planning/SKILL.md    |
 | Ad copy, landing page, subject line, CTA  | skills/copywriting/SKILL.md          |
+| Social listening, X/Twitter monitoring    | skills/social-listening/SKILL.md     |
 | Campaign performance, analytics, optimise | skills/performance-analysis/SKILL.md |
 | Content calendar, publishing schedule     | skills/content-calendar/SKILL.md     |
 | Persona, ICP, buyer profile, audience     | skills/persona-icp/SKILL.md          |
